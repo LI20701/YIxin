@@ -36,5 +36,4 @@ How to contribute
 - Open Issues: ideas, suggestions, or reproducible bugs (use synthetic or fully anonymized data)
 - Research/Ethics collaboration welcome: psychologists, ethicists, or legal experts for protocol design
 
-Project lead: LI20701
 Contact: cheng.li.26@outlook.com
